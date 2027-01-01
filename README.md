@@ -19,7 +19,7 @@ Add maven dependency into your project:
 <dependency>
     <groupId>org.rus4j</groupId>
     <artifactId>numbify</artifactId>
-    <verion>2.4.1</verion>
+    <version>2.4.1</version>
 </dependency>
 ```
 Gradle dependency:
